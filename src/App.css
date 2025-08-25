@@ -1,3 +1,230 @@
+body,
+#root,
+.app {
+  font-family: 'Roboto', Arial, sans-serif;
+  background: linear-gradient(120deg, #e3f2fd 0%, #fff 100%);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 64px;
+  margin: 48px 0 0 0;
+  animation: slideUp 0.6s ease-out;
+}
+
+.left-panel,
+.right-panel {
+  background: rgba(30, 30, 30, 0.92);
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(25, 118, 210, 0.08), 0 1.5px 8px rgba(0, 0, 0, 0.08);
+  padding: 32px 28px;
+  min-width: 340px;
+  color: #fff;
+  border: 1.5px solid rgba(25, 118, 210, 0.12);
+  animation: fadeIn 0.8s;
+  margin: 0 12px;
+}
+
+input,
+.debt-input {
+  border-radius: 8px !important;
+  border: 1.5px solid #1976d2 !important;
+  background: #222 !important;
+  color: #fff !important;
+  padding: 10px 14px !important;
+  font-size: 1.08rem !important;
+  margin-bottom: 8px !important;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+.debt-input:focus {
+  border-color: #ffd600 !important;
+  box-shadow: 0 0 0 2px #ffd60044;
+}
+
+.debt-input {
+  background: #fff3e0 !important;
+  color: #d32f2f !important;
+  border: 2px solid #d32f2f !important;
+  font-weight: bold !important;
+  font-size: 1.15rem !important;
+  transition: all 0.2s;
+  cursor: pointer !important;
+  box-shadow: 0 2px 8px #d32f2f22;
+  position: relative;
+}
+
+.debt-input:hover,
+.debt-input:focus {
+  background: #ffebee !important;
+  color: #b71c1c !important;
+  border-color: #b71c1c !important;
+  box-shadow: 0 4px 16px #d32f2f33;
+  animation: shake 0.2s;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-2px);
+  }
+
+  50% {
+    transform: translateX(2px);
+  }
+
+  75% {
+    transform: translateX(-2px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Nếu không nợ thì màu xanh */
+.debt-input.no-debt {
+  background: #e8f5e9 !important;
+  color: #388e3c !important;
+  border-color: #388e3c !important;
+  box-shadow: 0 2px 8px #388e3c22;
+}
+
+.debt-input.no-debt:hover,
+.debt-input.no-debt:focus {
+  background: #c8e6c9 !important;
+  color: #1b5e20 !important;
+  border-color: #1b5e20 !important;
+  box-shadow: 0 4px 16px #388e3c33;
+}
+
+button,
+.pay-btn,
+.fee-modal-pay-btn {
+  background: linear-gradient(90deg, #1976d2 60%, #43a047 100%);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 14px 36px;
+  font-size: 1.13rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 16px rgba(25, 118, 210, 0.18);
+  letter-spacing: 0.5px;
+  outline: none;
+}
+
+button:hover,
+.pay-btn:hover,
+.fee-modal-pay-btn:hover {
+  background: linear-gradient(90deg, #1565c0 60%, #388e3c 100%);
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 8px 24px rgba(25, 118, 210, 0.28);
+}
+
+button:active,
+.pay-btn:active,
+.fee-modal-pay-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.table-container,
+.fee-table {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(25, 118, 210, 0.08);
+}
+
+.fee-table th,
+.invoice-table th {
+  font-size: 1.08rem;
+  font-weight: bold;
+  color: #1976d2;
+  background: #e3f2fd;
+  letter-spacing: 0.5px;
+}
+
+.fee-table td,
+.invoice-table td {
+  font-size: 1.08rem;
+  color: #222;
+}
+
+.fee-table tr:hover,
+.invoice-table tr:hover {
+  background: #e3f2fd88;
+}
+
+.amount,
+.qr-amount {
+  color: #43a047 !important;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1100px) {
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .bottom-panel {
+    min-width: 0;
+    width: 100%;
+    padding: 0 8px;
+  }
+
+  .invoice-table {
+    min-width: 0;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+
 .App {
   text-align: center;
 }
@@ -32,7 +259,39 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+.bottom-panel {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+  margin-top: 36px;
+  animation: slideUp 1s ease-out;
+}
+
+.student-info label {
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: #e3f2fd;
+  margin-top: 8px;
+  margin-bottom: 2px;
+  letter-spacing: 0.2px;
+}
+
+.student-info input {
+  margin-bottom: 10px !important;
+}
+
+h2,
+.fee-modal-title,
+.search-title {
+  color: #1976d2;
+  font-size: 1.35rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
 }

@@ -1,0 +1,43 @@
+.header {
+    width: 100%;
+    background: white;
+    padding: 16px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transition: box-shadow 0.2s;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo {
+    height: 48px;
+}
+
+.title {
+    font-size: 1.7rem;
+    font-weight: 800;
+    font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(90deg, #1976d2 40%, #43a047 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+    text-transform: uppercase;
+}
+
+.app,
+body {
+    padding-top: 80px;
+}

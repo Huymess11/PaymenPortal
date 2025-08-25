@@ -1,0 +1,269 @@
+/* FeeModal.css - Style cơ bản cho modal */
+
+.fee-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.fee-modal {
+    background: #fff;
+    padding: 24px 32px;
+    border-radius: 8px;
+    min-width: 340px;
+    max-width: 95vw;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.fee-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.fee-modal-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.fee-modal-close,
+.fee-modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333;
+}
+
+.fee-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+}
+
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+}
+
+.fee-table th,
+.fee-table td {
+    border: 1px solid #ddd;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.fee-table th {
+    background: #f5f5f5;
+}
+
+.fee-modal-footer {
+    margin-top: 12px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.fee-modal-pay-btn {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 18px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.fee-modal-pay-btn:disabled {
+    background: #bdbdbd;
+    cursor: not-allowed;
+}
+
+.fee-modal.modern {
+    background: #fff;
+    padding: 28px 28px 20px 28px;
+    border-radius: 10px;
+    min-width: 340px;
+    max-width: 95vw;
+    box-shadow: 0 2px 12px rgba(30, 30, 30, 0.10);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fee-modal-title {
+    font-size: 1.18rem;
+    font-weight: bold;
+    color: #1976d2;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.fee-table.modern {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: none;
+    margin-bottom: 12px;
+    border-collapse: collapse;
+}
+
+.fee-table.modern th {
+    background: #1976d2 !important;
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    padding: 10px 12px;
+    border-bottom: 1.5px solid #e0e0e0;
+    text-align: center;
+}
+
+.fee-table.modern td {
+    color: #333 !important;
+    font-weight: 500;
+    background: #fff;
+    font-size: 1.01rem;
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s;
+}
+
+.fee-table.modern tr:hover td,
+.fee-table.modern tr.selected td {
+    background: #e3f2fd;
+    color: #1976d2 !important;
+    font-weight: 600;
+}
+
+.amount {
+    color: #1976d2 !important;
+    font-weight: 700;
+    font-size: 1.08rem;
+}
+
+.fee-modal-total-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0 6px 0;
+    width: 100%;
+}
+
+.fee-modal-total-label {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #222;
+}
+
+.fee-modal-total-amount {
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: #1976d2;
+    background: #f5f5f5;
+    border-radius: 6px;
+    padding: 4px 16px;
+}
+
+.fee-modal-pay-btn.big {
+    width: 100%;
+    font-size: 1.08rem;
+    padding: 12px 0;
+    border-radius: 20px;
+    margin-top: 8px;
+    background: #1976d2;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: none;
+    border: none;
+    transition: background 0.2s;
+}
+
+.fee-modal-pay-btn.big:hover {
+    background: #1565c0;
+    transform: none;
+}
+
+.fee-modal-empty {
+    text-align: center;
+    color: #888;
+    font-size: 1.08rem;
+    margin: 24px 0 16px 0;
+}
+
+/* Nút tắt hiện đại cho modal */
+.modern-close-btn {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border: 1.5px solid #1976d2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    color: #1976d2;
+    font-size: 24px;
+    z-index: 10;
+    box-shadow: none;
+}
+
+.modern-close-btn:hover {
+    background: #e3f0fb;
+    color: #fff;
+    border-color: #1976d2;
+}
+
+.simple-close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none !important;
+    border: none;
+    color: #aaa;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0;
+    z-index: 10;
+    line-height: 1;
+    transition: color 0.18s;
+}
+
+.simple-close-btn:hover {
+    color: #333;
+    background: none !important;
+}
+
+.fee-table.modern td,
+.fee-table.modern th {
+    color: #111 !important;
+    font-weight: 700;
+}
+
+.fee-table.modern tr:hover td,
+.fee-table.modern tr.selected td {
+    background: #f5f5f5;
+    color: #111 !important;
+    font-weight: 700;
+}

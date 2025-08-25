@@ -1,0 +1,97 @@
+.student-info {
+    display: flex;
+    flex-direction: column;
+    background: rgba(34, 34, 34, 0.92) !important;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+    color: #fff;
+    padding: 24px 18px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.student-info input,
+.student-info select {
+    display: block;
+    width: 100%;
+    background: #222 !important;
+    border: 1.5px solid #4fc3f7;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    color: #fff !important;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border 0.2s;
+}
+
+.student-info input[readonly],
+.student-info input[disabled] {
+    background: #333 !important;
+    color: #bbb !important;
+}
+
+.student-info label,
+.student-info span {
+    display: block;
+    margin-bottom: 6px;
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.debt-input {
+    cursor: pointer;
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+    transition: all 0.2s;
+}
+
+.debt-input:hover {
+    background-color: #ffeaa7;
+    border-color: #fdcb6e;
+}
+
+.debt-input.no-debt {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    cursor: default;
+}
+
+.debt-input.no-debt:hover {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.student-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.history-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.history-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.history-btn:active {
+    transform: translateY(0);
+}
